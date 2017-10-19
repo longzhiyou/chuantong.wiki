@@ -40,6 +40,9 @@
 - [神煞](神煞)
 - [杂论](杂论)
     - [四库全书目录](http://ourartnet.com/Sikuquanshu/Sikuquanshuzongmulu/109.asp)
+## 象法
+- [十神象法](十神象法)
+- [干支象法](干支象法)
 
 ### 思
 - 三元与三才
